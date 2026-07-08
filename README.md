@@ -3,7 +3,7 @@
 A sci-fi deckbuilding roguelike built with React. Salvage gear, build your deck,
 and fight your way through a dead ship — permadeath included.
 
-🎮 **Play it here:** [your itch.io link]
+🎮 **Play it here:** [https://linkjigarshah.itch.io/derelict]
 
 ## Features
 - 8-floor branching map with combat, elite fights, a shop, rest bays, and story events
